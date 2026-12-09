@@ -5,4 +5,4 @@ Public web resource for the Google Play listings of **Marmah 90** (`com.marmah90
 - Privacy policy: https://youssefemadeldn.github.io/marmah90-privacy-policy/
 - Account deletion: https://youssefemadeldn.github.io/marmah90-privacy-policy/#delete-account
 
-The site is the single `index.html` on the `main` branch, served by GitHub Pages.
+The page is `index.html`. `main` holds the source; GitHub Pages publishes it from the `gh-pages` branch, so edits to the page go in both places (or copy `main:index.html` to `gh-pages`).
